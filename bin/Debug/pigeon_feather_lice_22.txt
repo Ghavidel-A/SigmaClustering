@@ -1,5 +1,0 @@
------------------------
-PS: Parsimony Score: 614
-Orig PS: Parsimony Score: 640
-Improved Time:Process Time: 12 seconds
-Orig Time:Process Time: 12 seconds
