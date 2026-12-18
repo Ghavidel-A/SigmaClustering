@@ -1,0 +1,10 @@
+D:\Projects\VS projects\SClustering\waitingForm\bin\Debug\waitingForm.exe.config
+D:\Projects\VS projects\SClustering\waitingForm\bin\Debug\waitingForm.exe
+D:\Projects\VS projects\SClustering\waitingForm\bin\Debug\waitingForm.pdb
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.SuggestedBindingRedirects.cache
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.Form1.resources
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.Properties.Resources.resources
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.GenerateResource.cache
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.CoreCompileInputs.cache
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.exe
+D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.pdb
