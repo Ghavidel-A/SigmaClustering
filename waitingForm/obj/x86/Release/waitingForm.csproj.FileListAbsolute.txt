@@ -18,3 +18,21 @@ D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Release\waitingForm.cspr
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Release\waitingForm.csproj.CoreCompileInputs.cache
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Release\waitingForm.exe
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Release\waitingForm.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\waitingForm.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\waitingForm.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\waitingForm.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\Bio.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\Bio.IO.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\Bio.Pamsam.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\OxyPlot.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Release\PdfSharp.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.csproj.AssemblyReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.csproj.SuggestedBindingRedirects.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.Form1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.Properties.Resources.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.csproj.GenerateResource.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.csproj.CoreCompileInputs.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.csproj.CopyComplete
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Release\waitingForm.pdb
