@@ -254,3 +254,24 @@ D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.exe.config
 D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.exe
 D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.pdb
 D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.CopyComplete
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.AssemblyReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.SuggestedBindingRedirects.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.Form2.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.FormComment.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Release\PhylogeneticTree.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Release\PhylogeneticTree.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Release\PhylogeneticTree.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.CoreCompileInputs.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Release\PhylogeneticTree.csproj.CopyComplete

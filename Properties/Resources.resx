@@ -160,18 +160,14 @@
   <data name="1407926678_Streamline-76" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\1407926678_Streamline-76.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="me111" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\me111.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
+
   <data name="category2" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\category2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="1356551413_help_black" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\1356551413_help_black.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="me11" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\me11.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
+  
   <data name="config2" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\config2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
