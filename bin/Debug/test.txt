@@ -1,0 +1,315 @@
+Attempt 1:
+Estimated tree: 
+((((5,(7,4)),(20,23)),(1,((12,(13,(16,17))),(0,(24,(9,(26,(8,10)))))))),((15,(14,(18,(11,19)))),(6,((21,25),(22,(2,3))))))
+Parsimony Score: 304
+Process Time: 44 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+((((20,(23,(22,21))),((26,(25,24)),((17,18),19))),((9,(8,6)),((((7,11),4),(10,12)),((3,13),(2,5))))),((16,(14,15)),(((((((39,44),(29,(49,50))),(42,41)),((48,(1,0)),28)),((51,45),(31,30))),(38,((35,(37,36)),(34,(33,(32,40)))))),((47,46),(43,27)))))
+Parsimony Score: 1064
+Process Time: 268 seconds
+Tree Depth: 10
+
+Attempt 1:
+Estimated tree: 
+(((39,((29,((41,42),(49,50))),44)),((((2,((13,3),(((8,6),9),5))),(12,((11,7),10))),4),(((19,(18,17)),((20,(23,(21,22))),(25,(24,26)))),(((15,16),14),(1,0))))),((((((27,43),(46,47)),(48,28)),37),(((34,(40,38)),(32,(35,33))),36)),((30,31),(51,45))))
+Parsimony Score: 1055
+Process Time: 240 seconds
+Tree Depth: 10
+
+Attempt 1:
+Estimated tree: 
+((((48,((1,0),28)),((51,((30,31),45)),(((43,27),(47,46)),(((37,36),35),(38,(34,(32,(33,40)))))))),(((50,49),29),((39,44),(42,41)))),(((((3,((2,5),13)),((6,8),9)),(10,((7,11),(4,12)))),(((26,(25,24)),23),((19,(18,17)),(21,(22,20))))),(15,(16,14))))
+Parsimony Score: 1097
+Process Time: 244 seconds
+Tree Depth: 10
+
+Attempt 1:
+Estimated tree: 
+(((((((31,30),(51,45)),((14,15),16)),(47,((43,27),46))),(32,(40,(((37,36),35),(38,(33,34)))))),(21,(20,(23,22)))),((5,(((8,(9,6)),(7,(((12,10),4),11))),((3,13),2))),(((17,(19,18)),(24,(26,25))),((((50,49),(41,42)),29),(((48,28),(1,0)),(39,44))))))
+Parsimony Score: 1150
+Process Time: 242 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+(((((3,13),(20,(12,(1,14)))),(((11,9),16),(19,15))),((0,6),((4,21),((2,(8,5)),(18,17))))),(10,7))
+Parsimony Score: 620
+Process Time: 18 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((16,((3,15),9)),((4,21),(8,(((18,17),(2,(0,6))),((11,13),5))))),((10,7),(19,(20,(12,(14,1))))))
+Parsimony Score: 615
+Process Time: 17 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+(((15,16),((10,7),((13,3),(8,(11,9))))),(((6,(((18,17),5),2)),(12,(1,14))),(((19,20),0),(21,4))))
+Parsimony Score: 626
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((((3,13),(9,11)),(17,18)),(21,4)),((8,(5,16)),(((20,19),(10,7)),(14,(12,1))))),(0,((15,2),6)))
+Parsimony Score: 627
+Process Time: 16 seconds
+Tree Depth: 6
+
+Attempt 1:
+Estimated tree: 
+(((21,4),(((7,10),((15,16),9)),((19,(12,(1,14))),(6,2)))),(((((20,0),3),13),11),((18,17),(5,8))))
+Parsimony Score: 618
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((17,18),((6,((15,((14,(12,1)),(((5,(4,21)),0),20))),19)),(13,3))),(((10,7),(11,(2,(8,16)))),9))
+Parsimony Score: 628
+Process Time: 16 seconds
+Tree Depth: 11
+
+Attempt 1:
+Estimated tree: 
+(((12,(1,14)),((19,(0,20)),((21,4),((17,18),(((3,13),5),(2,6)))))),(((11,9),(15,16)),((10,7),8)))
+Parsimony Score: 627
+Process Time: 16 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+(((6,((1,(12,14)),(8,5))),(((9,16),15),((20,19),(7,10)))),(((2,((3,13),11)),(17,18)),(0,(4,21))))
+Parsimony Score: 629
+Process Time: 16 seconds
+Tree Depth: 6
+
+Attempt 1:
+Estimated tree: 
+((12,(14,1)),(((9,16),8),((5,((((13,3),(11,(2,15))),((7,10),(20,19))),(6,0))),((4,21),(18,17)))))
+Parsimony Score: 627
+Process Time: 16 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+(((11,((3,(7,10)),(((21,4),(19,20)),0))),((6,5),13)),((15,((8,9),16)),(((18,17),2),(1,(14,12)))))
+Parsimony Score: 624
+Process Time: 17 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((4,21),((((13,(0,5)),3),(9,(11,(8,16)))),(((7,10),(20,19)),((14,(12,1)),(6,((17,18),(15,2)))))))
+Parsimony Score: 629
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((0,(((2,(8,5)),((18,17),(3,13))),(((((15,16),9),((21,4),19)),(10,7)),11))),(20,(1,(14,12)))),6)
+Parsimony Score: 617
+Process Time: 15 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+(((((9,11),((((2,16),15),6),(17,18))),8),((20,(1,(14,12))),((7,10),19))),((((0,5),13),3),(4,21)))
+Parsimony Score: 620
+Process Time: 17 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+((((17,18),(2,(8,5))),(((21,4),(((12,(14,1)),(0,6)),(20,15))),19)),((((13,3),(16,9)),11),(10,7)))
+Parsimony Score: 623
+Process Time: 15 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+((2,((18,17),((((12,(14,1)),8),(((19,((5,3),(4,21))),(20,0)),(13,((10,7),11)))),6))),((9,16),15))
+Parsimony Score: 617
+Process Time: 15 seconds
+Tree Depth: 10
+
+Attempt 1:
+Estimated tree: 
+(((((3,(0,11)),(9,(7,10))),((14,(1,12)),8)),((20,19),(4,21))),((((17,18),(5,6)),13),(2,(16,15))))
+Parsimony Score: 622
+Process Time: 15 seconds
+Tree Depth: 6
+
+Attempt 1:
+Estimated tree: 
+((((0,(((9,16),15),((((18,17),(3,13)),(8,5)),(2,(19,6))))),(20,(1,(14,12)))),(7,10)),((4,21),11))
+Parsimony Score: 626
+Process Time: 15 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+(((((20,((7,10),19)),(4,21)),(((6,0),(2,5)),(18,17))),(8,(1,(12,14)))),((3,13),(((15,16),9),11)))
+Parsimony Score: 618
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((11,(((13,3),(5,(0,(2,6)))),((8,(17,18)),(21,4)))),((7,10),(((1,(12,14)),(19,20)),(16,(9,15)))))
+Parsimony Score: 622
+Process Time: 15 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((((8,16),15),((19,(4,21)),((1,(12,14)),20))),(6,(0,(((17,18),2),(((11,3),13),5))))),(9,(10,7)))
+Parsimony Score: 622
+Process Time: 15 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+(((6,((19,20),(12,(14,1)))),(((5,8),(11,((10,7),9))),(((16,15),2),(17,18)))),((4,21),((13,3),0)))
+Parsimony Score: 618
+Process Time: 15 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((2,(5,(0,6))),((((16,15),20),(1,(12,14))),(13,3))),(((((21,4),(9,11)),(8,(10,7))),19),(18,17)))
+Parsimony Score: 626
+Process Time: 15 seconds
+Tree Depth: 6
+
+Attempt 1:
+Estimated tree: 
+((((10,7),(14,(12,1))),(20,((13,3),(19,0)))),((((15,16),9),11),((6,(2,(8,5))),((21,4),(17,18)))))
+Parsimony Score: 626
+Process Time: 15 seconds
+Tree Depth: 6
+
+Attempt 1:
+Estimated tree: 
+(((18,17),2),(6,((((0,20),(((7,10),19),((4,21),(15,((((3,13),11),9),16))))),(5,8)),(1,(12,14)))))
+Parsimony Score: 617
+Process Time: 15 seconds
+Tree Depth: 12
+
+Attempt 1:
+Estimated tree: 
+(((7,10),((((11,9),(8,16)),15),2)),((17,18),(((3,(5,13)),(19,6)),((((1,(12,14)),20),0),(21,4)))))
+Parsimony Score: 624
+Process Time: 16 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+((((20,19),(12,(14,1))),(10,7)),(((3,(5,13)),11),(((9,8),(18,17)),(((0,6),(2,(16,15))),(21,4)))))
+Parsimony Score: 622
+Process Time: 15 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((((14,(1,12)),8),2),(16,15)),((((19,9),(7,10)),11),(((3,0),20),(21,4)))),((5,(6,13)),(17,18)))
+Parsimony Score: 622
+Process Time: 15 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((8,(7,(37,((32,34),(6,(31,9)))))),(12,(43,0))),((20,(29,(40,(27,(33,(((21,1),17),(28,((41,(44,16)),(45,42))))))))),(((19,18),(14,15)),((24,((13,23),((22,(26,25)),(2,3)))),(10,((5,11),4)))))),((36,38),(30,(35,39))))
+Parsimony Score: 91
+Process Time: 181 seconds
+Tree Depth: 13
+
+Attempt 1:
+Estimated tree: 
+(((5,((19,(12,(14,1))),((18,17),(6,2)))),(7,10)),(((3,((21,4),8)),9),((13,(((16,15),20),0)),11)))
+Parsimony Score: 630
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((0,(21,4)),(((((10,7),3),9),11),(((13,((20,19),(12,(1,14)))),6),(16,15)))),(8,((2,(17,18)),5)))
+Parsimony Score: 618
+Process Time: 15 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+((14,(1,12)),(((15,(19,20)),((6,5),(3,13))),((16,9),((2,(18,17)),((10,7),((8,(0,(21,4))),11))))))
+Parsimony Score: 628
+Process Time: 15 seconds
+Tree Depth: 9
+
+Attempt 1:
+Estimated tree: 
+(((17,18),(14,(1,12))),((((2,((9,16),15)),6),(5,((((20,19),(10,7)),((11,0),(21,4))),8))),(3,13)))
+Parsimony Score: 627
+Process Time: 16 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+((((21,4),((9,16),(((15,2),(0,6)),((5,8),(18,17))))),(13,((11,(7,10)),3))),((14,(1,12)),(19,20)))
+Parsimony Score: 619
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((21,4),((((16,15),2),(17,18)),(((5,8),9),11))),((6,0),((3,13),(((10,7),19),((12,(1,14)),20)))))
+Parsimony Score: 617
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((7,10),(9,11)),(2,(16,15))),(((17,18),(((3,13),0),((8,(12,(1,14))),(5,6)))),((4,21),(20,19))))
+Parsimony Score: 624
+Process Time: 16 seconds
+Tree Depth: 8
+
+Attempt 1:
+Estimated tree: 
+((((10,7),(9,((19,6),((16,15),2)))),((11,0),(8,5))),(((21,4),(17,18)),(((12,(14,1)),20),(3,13))))
+Parsimony Score: 627
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+(((1,(14,12)),(6,((17,18),2))),(((((16,8),9),(((5,13),3),((15,20),0))),(11,(21,4))),((7,10),19)))
+Parsimony Score: 616
+Process Time: 15 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((((11,3),13),((1,(12,14)),20)),(10,7)),((4,21),(0,19))),((17,18),((16,9),(((8,5),6),(2,15)))))
+Parsimony Score: 625
+Process Time: 16 seconds
+Tree Depth: 7
+
+Attempt 1:
+Estimated tree: 
+((((6,(((17,18),(2,5)),0)),(((11,(((8,(9,(15,16))),19),(21,4))),(13,(20,3))),(7,10))),(14,1)),12)
+Parsimony Score: 628
+Process Time: 16 seconds
+Tree Depth: 11
+
+Attempt 1:
+Estimated tree: 
+((1,(14,12)),(((2,6),(((0,20),((19,(((7,10),11),3)),(21,4))),((5,13),(17,18)))),(15,((9,8),16))))
+Parsimony Score: 624
+Process Time: 16 seconds
+Tree Depth: 10
+

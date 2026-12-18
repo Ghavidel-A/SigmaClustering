@@ -1,0 +1,256 @@
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\PhylogeneticTree.exe.config
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\Bio.dll
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\Bio.IO.dll
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\Bio.Pamsam.dll
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\bin\Release\Bio.pdb
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\ResolveAssemblyReference.cache
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Form1.resources
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Help.resources
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Settings.resources
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\GenerateResource.read.1.tlog
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\GenerateResource.write.1.tlog
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\PhylogeneticTree\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+G:\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe.config
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.exe
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.pdb
+G:\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe
+G:\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.pdb
+G:\VS_Win\PhylogeneticTree\bin\Release\Bio.dll
+G:\VS_Win\PhylogeneticTree\bin\Release\Bio.IO.dll
+G:\VS_Win\PhylogeneticTree\bin\Release\Bio.Pamsam.dll
+G:\VS_Win\PhylogeneticTree\bin\Release\Bio.pdb
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\ResolveAssemblyReference.cache
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Form1.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Help.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Settings.resources
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.read.1.tlog
+G:\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.write.1.tlog
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\PhylogeneticTree.exe.config
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.exe
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.pdb
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\PhylogeneticTree.exe
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\PhylogeneticTree.pdb
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\Bio.dll
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\Bio.IO.dll
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\Bio.Pamsam.dll
+G:\p\VS_Win\PhylogeneticTree10\bin\Release\Bio.pdb
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\ResolveAssemblyReference.cache
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.Form1.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.Help.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\PhylogeneticTree.Settings.resources
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\GenerateResource.read.1.tlog
+G:\p\VS_Win\PhylogeneticTree10\obj\x86\Release\GenerateResource.write.1.tlog
+G:\p\VS_Win\backup\PhylogeneticTree\bin\Release\PhylogeneticTree.exe.config
+G:\p\VS_Win\backup\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+G:\p\VS_Win\backup\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.exe
+G:\p\VS_Win\backup\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.pdb
+G:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe.config
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.exe
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.pdb
+G:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe
+G:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.pdb
+G:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.dll
+G:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.IO.dll
+G:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.Pamsam.dll
+G:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.pdb
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\ResolveAssemblyReference.cache
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Form1.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Help.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Settings.resources
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.read.1.tlog
+G:\p\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.write.1.tlog
+D:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe.config
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.exe
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.pdb
+D:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.exe
+D:\p\VS_Win\PhylogeneticTree\bin\Release\PhylogeneticTree.pdb
+D:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.dll
+D:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.IO.dll
+D:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.Pamsam.dll
+D:\p\VS_Win\PhylogeneticTree\bin\Release\Bio.pdb
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\ResolveAssemblyReference.cache
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.read.1.tlog
+D:\p\VS_Win\PhylogeneticTree\obj\x86\Release\GenerateResource.write.1.tlog
+E:\Projects\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.exe.config
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.Cache
+D:\p\VS_Win\SClustering\bin\Release\PhylogeneticTree.exe.config
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.exe
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+D:\p\VS_Win\SClustering\bin\Release\PhylogeneticTree.exe
+D:\p\VS_Win\SClustering\bin\Release\PhylogeneticTree.pdb
+D:\p\VS_Win\SClustering\bin\Release\Bio.dll
+D:\p\VS_Win\SClustering\bin\Release\Bio.IO.dll
+D:\p\VS_Win\SClustering\bin\Release\Bio.Pamsam.dll
+D:\p\VS_Win\SClustering\bin\Release\Bio.pdb
+D:\p\VS_Win\SClustering\obj\x86\Release\ResolveAssemblyReference.cache
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\p\VS_Win\SClustering\obj\x86\Release\GenerateResource.read.1.tlog
+D:\p\VS_Win\SClustering\obj\x86\Release\GenerateResource.write.1.tlog
+D:\p\VS_Win\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\p\VS_Win\SClustering\bin\Release\PdfSharp.dll
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csprojResolveAssemblyReference.cache
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\university\My Project\bio\SClustering\bin\Release\PhylogeneticTree.exe.config
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.exe
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+D:\university\My Project\bio\SClustering\bin\Release\PhylogeneticTree.exe
+D:\university\My Project\bio\SClustering\bin\Release\PhylogeneticTree.pdb
+D:\university\My Project\bio\SClustering\bin\Release\Bio.dll
+D:\university\My Project\bio\SClustering\bin\Release\Bio.IO.dll
+D:\university\My Project\bio\SClustering\bin\Release\Bio.Pamsam.dll
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.csprojResolveAssemblyReference.cache
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.Cache
+D:\university\My Project\bio\SClustering\bin\Release\Bio.Comparative.dll
+D:\university\My Project\bio\SClustering\bin\Release\Bio.Padena.dll
+D:\university\My Project\bio\SClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Form2.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\bin\Release\PhylogeneticTree.exe.config
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\bin\Release\PhylogeneticTree.exe
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\bin\Release\PhylogeneticTree.pdb
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.csprojResolveAssemblyReference.cache
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.Form1.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.Form2.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.Help.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.Settings.resources
+E:\Projects\VS 10 Win\bio_projects\SClustering20160215_2\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.Cache
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\PhylogeneticTree.exe.config
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.exe
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.pdb
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\PhylogeneticTree.exe
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\PhylogeneticTree.pdb
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\Bio.Comparative.dll
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\Bio.dll
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\Bio.IO.dll
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\Bio.Padena.dll
+D:\university\My Project\bio\new\SClustering20160216_3\bin\Release\Bio.Pamsam.dll
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.csprojResolveAssemblyReference.cache
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.Form2.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\university\My Project\bio\new\SClustering20160216_3\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.Cache
+X:\Programs\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.exe.config
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.exe
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+X:\Programs\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.exe
+X:\Programs\VS 10 Win\bio_projects\SClustering\bin\Release\PhylogeneticTree.pdb
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csprojResolveAssemblyReference.cache
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Form2.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.FormComment.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+X:\Programs\VS 10 Win\bio_projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.Cache
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\bin\Release\PhylogeneticTree.exe.config
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\bin\Release\PhylogeneticTree.exe
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\bin\Release\PhylogeneticTree.pdb
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.csproj.AssemblyReference.cache
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.Form2.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.FormComment.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.cache
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.csproj.CoreCompileInputs.cache
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.csproj.CopyComplete
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.exe
+C:\Users\Abolfazl\Downloads\SClustering\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.AssemblyReference.cache
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.SuggestedBindingRedirects.cache
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.AboutBox1.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.CheckUpdate.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.Form1.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.Form2.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.FormComment.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.FormSaved.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.frmTemp.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.Help.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.Properties.Resources.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.Settings.resources
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.GenerateResource.cache
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.CoreCompileInputs.cache
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.exe
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.pdb
+D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.exe.config
+D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.exe
+D:\Projects\VS projects\SClustering\bin\Release\PhylogeneticTree.pdb
+D:\Projects\VS projects\SClustering\obj\x86\Release\PhylogeneticTree.csproj.CopyComplete
