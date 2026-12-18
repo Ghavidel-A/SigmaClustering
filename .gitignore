@@ -1,0 +1,19 @@
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio profiling files
+*.psess
+*.vsp
+*.vspx
+
+# Temporary files
+*.tmp
+*.log
+
+# Keep source dependencies and datasets
+!Libraries/
+!datasets/
