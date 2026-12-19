@@ -4,8 +4,6 @@ Windows desktop application that builds rooted **maximum-parsimony trees** from 
 cluster-based version of stepwise addition (ISWA, *improved stepwise addition*), and analyses **DNA-barcode
 distances** (K2P distance matrix and barcoding-gap graph).
 
-> Status: research software. \\\[\\\[Add the paper reference / DOI here when available.]]
-
 ## What it does
 
 * **Tree construction.** Sequences are inserted one by one. Each new sequence is aligned to the consensus of every
@@ -18,7 +16,8 @@ input file as `<input>.ISWA.nwk` and `<input>.SW.nwk`.
 sequence pairs per distance interval for intraspecific, interspecific and intergeneric pairs. The class of a pair is
 read from the sequence identifiers (species and genus), so identifiers must contain genus and species.
 
-\[\[Insert 2–4 screenshots here, e.g. docs/screenshot\_sequences.png, docs/screenshot\_graph.png]]
+<img width="982" height="741" alt="figGraph" src="https://github.com/user-attachments/assets/ef5577bc-d70a-488f-8e95-41534c9bbd04" />
+
 
 ## Requirements
 
@@ -40,7 +39,7 @@ read from the sequence identifiers (species and genus), so identifiers must cont
 1. File → Open a FASTA file (for example from `datasets/`).
 2. Press **Run** (play button) to build the trees. Results appear in the *Result* tab, Newick files next to the input.
 3. Press the **Distance Matrix** button (or open the *Distance Matrix* / *Graph* tab) for the K2P matrix and the barcoding-gap graph.
-Clicking a point of the graph lists the sequence pairs of that distance interval.
+Clicking a point on the graph lists the sequence pairs of that distance interval.
 
 ## Main settings
 
