@@ -2161,15 +2161,18 @@ namespace PhylogeneticTree
                 return;
             }
 
-            System.Windows.Forms.DataVisualization.Charting.Series sr_daroonGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Intra Species");
-            System.Windows.Forms.DataVisualization.Charting.Series sr_beinGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Inter Species");
-            System.Windows.Forms.DataVisualization.Charting.Series sr_beinJens = new System.Windows.Forms.DataVisualization.Charting.Series("Inter Genera");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_daroonGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Intraspecific");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_beinGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Interspecific");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_beinJens = new System.Windows.Forms.DataVisualization.Charting.Series("Intergeneric");
             sr_daroonGoone.ChartType = chartType;
             sr_daroonGoone.Color = Color.Green;
+            sr_daroonGoone.LegendToolTip = "same species: Highest genetic and compatibility overlap";
             sr_beinGoone.ChartType = chartType;
             sr_beinGoone.Color = Color.Red;
+            sr_beinGoone.LegendToolTip = "different species, same genus: Moderate compatibilityd";
             sr_beinJens.ChartType = chartType;
             sr_beinJens.Color = Color.Blue;
+            sr_beinJens.LegendToolTip = "different genera: Lowest natural compatibility";
 
             dataForGraph_DaroonGoone = pda.createDNAGraph(pda.pairwisedDnaMatrix, gooneJensType.daroon_goone, intervals);
             dataForGraph_beinGoone = pda.createDNAGraph(pda.pairwisedDnaMatrix, gooneJensType.bein_goone, intervals);
@@ -2180,7 +2183,6 @@ namespace PhylogeneticTree
             chart1.Series.Add(sr_beinGoone);
             chart1.Series.Add(sr_beinJens);
             chart1.Legends[0].Docking = Docking.Top;
-
             chart1.ChartAreas[0].AxisX.MajorGrid.LineWidth = 0;
 
             for (int i = 0; i < dataForGraph_DaroonGoone.Count; i++)

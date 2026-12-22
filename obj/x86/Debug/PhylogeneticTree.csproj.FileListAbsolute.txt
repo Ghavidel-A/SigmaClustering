@@ -137,3 +137,26 @@ D:\Projects\VS projects\SClustering\obj\x86\Debug\PhylogeneticTree.csproj.CopyCo
 D:\Projects\VS projects\SClustering\obj\x86\Debug\PhylogeneticTree.exe
 D:\Projects\VS projects\SClustering\obj\x86\Debug\PhylogeneticTree.pdb
 D:\Projects\VS projects\SClustering\obj\x86\Debug\PhylogeneticTree.csproj.AssemblyReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Debug\PhylogeneticTree.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Debug\PhylogeneticTree.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Debug\PhylogeneticTree.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\bin\Debug\Bio.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.AssemblyReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.SuggestedBindingRedirects.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.ResolveComReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.AboutBox1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.CheckUpdate.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.Form1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.Form2.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.FormComment.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.FormSaved.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.frmTemp.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.Help.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.Properties.Resources.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.Settings.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.GenerateResource.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.CoreCompileInputs.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.csproj.CopyComplete
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\obj\x86\Debug\PhylogeneticTree.pdb

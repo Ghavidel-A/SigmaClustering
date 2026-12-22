@@ -8,3 +8,21 @@ D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.csproj
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.CoreCompileInputs.cache
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.exe
 D:\Projects\VS projects\SClustering\waitingForm\obj\x86\Debug\waitingForm.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\waitingForm.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\waitingForm.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\waitingForm.pdb
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\Bio.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\Bio.IO.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\Bio.Pamsam.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\OxyPlot.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\bin\Debug\PdfSharp.dll
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.AssemblyReference.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.SuggestedBindingRedirects.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.exe.config
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.Form1.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.Properties.Resources.resources
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.GenerateResource.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.CoreCompileInputs.cache
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.csproj.CopyComplete
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.exe
+D:\Projects\GITHUB-SClustering\SigmaClustering\waitingForm\obj\x86\Debug\waitingForm.pdb
