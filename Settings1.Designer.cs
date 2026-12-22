@@ -145,7 +145,7 @@ namespace PhylogeneticTree {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("105")]
+        [global::System.Configuration.DefaultSettingValueAttribute("1000")]
         public string NumberOfSequences {
             get {
                 return ((string)(this["NumberOfSequences"]));

@@ -860,7 +860,7 @@
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(106, 15);
             this.label14.TabIndex = 3;
-            this.label14.Text = "Inter Genus: Violet";
+            this.label14.Text = "Inter-Genera: Violet";
             // 
             // label7
             // 
@@ -871,7 +871,7 @@
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(104, 15);
             this.label7.TabIndex = 3;
-            this.label7.Text = "InterSpecies: Red";
+            this.label7.Text = "Inter-Species: Red";
             // 
             // label3
             // 
@@ -882,7 +882,7 @@
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(118, 15);
             this.label3.TabIndex = 3;
-            this.label3.Text = "Intra Species: Green";
+            this.label3.Text = "Intra-Species: Green";
             // 
             // dgvDistanceMatrix
             // 

@@ -33,7 +33,7 @@
       <Value Profile="(Default)">AboveNormal</Value>
     </Setting>
     <Setting Name="NumberOfSequences" Type="System.String" Scope="User">
-      <Value Profile="(Default)">105</Value>
+      <Value Profile="(Default)">1000</Value>
     </Setting>
     <Setting Name="NotificationEnabled1" Type="System.Boolean" Scope="User">
       <Value Profile="(Default)">True</Value>

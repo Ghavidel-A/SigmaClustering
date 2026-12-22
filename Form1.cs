@@ -37,6 +37,10 @@ namespace PhylogeneticTree
         public int IDLength = 0;
         public string preferredImageType;
         public double VarianceThreshold = 0.002;
+        // ---- version 2 options (see CHANGES.md)
+        public bool UseFastPS = true;                 // array-based Fitch evaluator (same scores as PS(), much faster)
+        public bool UseNearestAssignment = true;      // choose the cluster that contains the nearest placed sequence; false = PAMSAM alignment score (original)
+
         // Seed for reproducible runs; the SAME seed gives both methods the SAME sequence order.
         public int RandomSeed = 12345;
         // true  = original behaviour (consensus is updated by merging ambiguity codes)
@@ -166,8 +170,85 @@ namespace PhylogeneticTree
 
         }//end of method
 
+        // ---------- optional fast evaluator: the same Fitch computation on arrays (N and ? = wildcard, every other symbol = its own state)
+        int[][] leafMask; int[][] maskPool; Dictionary<char, int> stateBit;
+        void PrepareFast()
+        {
+            stateBit = new Dictionary<char, int>();
+            stateBit['A'] = 1; stateBit['C'] = 2; stateBit['G'] = 4; stateBit['T'] = 8; stateBit['-'] = 16;
+            int next = 32;
+            leafMask = new int[sequenceArray.Count][];
+            for (int s = 0; s < sequenceArray.Count; s++)
+            {
+                leafMask[s] = new int[SEQ_LENGTH];
+                for (int i = 0; i < SEQ_LENGTH; i++)
+                {
+                    char ch = sequenceArray[s][i];
+                    if (ch == 'N' || ch == '?') { leafMask[s][i] = 0; continue; }       // wildcard
+                    int bit;
+                    if (!stateBit.TryGetValue(ch, out bit)) { bit = next; next <<= 1; stateBit[ch] = bit; }
+                    leafMask[s][i] = bit;
+                }
+            }
+            maskPool = new int[sequenceArray.Count + 1][];
+            for (int k = 0; k < maskPool.Length; k++) maskPool[k] = new int[SEQ_LENGTH];
+        }
+        private int PSFast(string tree)
+        {
+            if (leafMask == null) PrepareFast();
+            int L = SEQ_LENGTH, score = 0, used = 0, sp = 0;
+            int[][] stack = new int[sequenceArray.Count + 2][];
+            for (int p = 0; p < tree.Length; p++)
+            {
+                char c = tree[p];
+                if (c >= '0' && c <= '9')
+                {
+                    int id = 0; int q = p;
+                    while (q < tree.Length && tree[q] >= '0' && tree[q] <= '9') { id = id * 10 + (tree[q] - '0'); q++; }
+                    p = q - 1; stack[sp++] = leafMask[id];
+                }
+                else if (c == ')')
+                {
+                    int[] b = stack[--sp], a = stack[--sp], r = maskPool[used++];
+                    for (int i = 0; i < L; i++)
+                    {
+                        int x = a[i], y = b[i];
+                        if (x == 0) r[i] = y;
+                        else if (y == 0) r[i] = x;
+                        else { int z = x & y; if (z != 0) r[i] = z; else { r[i] = x | y; score++; } }
+                    }
+                    stack[sp++] = r;
+                }
+            }
+            return score;
+        }
+
+        // p-distance between two sequences over sites where both have an unambiguous base (A, C, G or T)
+        static double PDistance(string a, string b, int L)
+        {
+            int cmp = 0, diff = 0;
+            for (int i = 0; i < L; i++)
+            {
+                char x = a[i], y = b[i];
+                if ((x == 'A' || x == 'C' || x == 'G' || x == 'T') && (y == 'A' || y == 'C' || y == 'G' || y == 'T')) { cmp++; if (x != y) diff++; }
+            }
+            return cmp == 0 ? 1.0 : (double)diff / cmp;
+        }
+        double NearestMemberDistance(cluster c, string s)
+        {
+            double best = double.MaxValue;
+            for (int m = 0; m < c.NumberOfLeaves; m++)
+            {
+                double d = PDistance(s, sequenceArray[c.leaves[m]], SEQ_LENGTH);
+                if (d < best) best = d;
+            }
+            return best;
+        }
+
+
         private int PS(string subTree)
         {
+            if (UseFastPS) return PSFast(subTree);
             int score = 0;
             int[] leaves = Leaves(subTree);
             string strTemp = "";
@@ -295,6 +376,7 @@ namespace PhylogeneticTree
         private int originalStepWiseAddition()
         {
             Random random = new Random(RandomSeed);
+            leafMask = null;   // recompute the sequence masks of the fast evaluator
             int[] nodes = MakeOrder(isequence.Count());
 
             int pbSteps = 2;
@@ -717,6 +799,7 @@ namespace PhylogeneticTree
             lblCount.Refresh(); pbWaiting.Refresh(); label4.Refresh(); lblTotal.Refresh(); label5.Refresh();
             //
             Random random = new Random(RandomSeed);
+            leafMask = null;   // recompute the sequence masks of the fast evaluator
             cluster.MaxLeaves = Math.Max(150, isequence.Count() + 2);
 
             int[] nodes = MakeOrder(isequence.Count());
@@ -841,8 +924,13 @@ namespace PhylogeneticTree
                 lblCount.Refresh();
                 for (int j = 0; j < clusters.Count; j++)
                 {
-                    Sequence seq = new Sequence(Alphabets.AmbiguousDNA, ((cluster)clusters[j]).consensus);
-                    alignmentScore = calculateDistance(seq, new Sequence(Alphabets.AmbiguousDNA, sequenceArray[nodes[i]])); //(ISequence)(sequenceArray[nodes[i]])); //table[(int)newNodes[i]]));
+                    if (UseNearestAssignment)
+                        alignmentScore = (float)(-NearestMemberDistance((cluster)clusters[j], sequenceArray[nodes[i]]));
+                    else
+                    {
+                        Sequence seq = new Sequence(Alphabets.AmbiguousDNA, ((cluster)clusters[j]).consensus);
+                        alignmentScore = calculateDistance(seq, new Sequence(Alphabets.AmbiguousDNA, sequenceArray[nodes[i]]));
+                    }
                     clustersScores[j] = alignmentScore;
                 }
                 lblCount.Refresh();
@@ -2161,18 +2249,18 @@ namespace PhylogeneticTree
                 return;
             }
 
-            System.Windows.Forms.DataVisualization.Charting.Series sr_daroonGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Intraspecific");
-            System.Windows.Forms.DataVisualization.Charting.Series sr_beinGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Interspecific");
-            System.Windows.Forms.DataVisualization.Charting.Series sr_beinJens = new System.Windows.Forms.DataVisualization.Charting.Series("Intergeneric");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_daroonGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Intra-Species");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_beinGoone = new System.Windows.Forms.DataVisualization.Charting.Series("Inter-Species");
+            System.Windows.Forms.DataVisualization.Charting.Series sr_beinJens = new System.Windows.Forms.DataVisualization.Charting.Series("Inter-Genera");
             sr_daroonGoone.ChartType = chartType;
             sr_daroonGoone.Color = Color.Green;
-            sr_daroonGoone.LegendToolTip = "same species: Highest genetic and compatibility overlap";
             sr_beinGoone.ChartType = chartType;
             sr_beinGoone.Color = Color.Red;
-            sr_beinGoone.LegendToolTip = "different species, same genus: Moderate compatibilityd";
             sr_beinJens.ChartType = chartType;
             sr_beinJens.Color = Color.Blue;
-            sr_beinJens.LegendToolTip = "different genera: Lowest natural compatibility";
+            sr_daroonGoone.LegendToolTip = "Same species: Highest genetic and compatibility overlap";
+            sr_beinGoone.LegendToolTip = "Different species, same genus: Moderate compatibilityd";
+            sr_beinJens.LegendToolTip = "Different genera: Lowest natural compatibility";
 
             dataForGraph_DaroonGoone = pda.createDNAGraph(pda.pairwisedDnaMatrix, gooneJensType.daroon_goone, intervals);
             dataForGraph_beinGoone = pda.createDNAGraph(pda.pairwisedDnaMatrix, gooneJensType.bein_goone, intervals);
@@ -2183,6 +2271,7 @@ namespace PhylogeneticTree
             chart1.Series.Add(sr_beinGoone);
             chart1.Series.Add(sr_beinJens);
             chart1.Legends[0].Docking = Docking.Top;
+
             chart1.ChartAreas[0].AxisX.MajorGrid.LineWidth = 0;
 
             for (int i = 0; i < dataForGraph_DaroonGoone.Count; i++)
