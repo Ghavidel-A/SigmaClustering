@@ -22,7 +22,7 @@ namespace PhylogeneticTree
             this.labelVersion.Text = "Version: 1.0 Beta";//String.Format("Version {0}", AssemblyVersion);
             this.labelCopyright.Text = "This computer software is free to use.";//AssemblyCopyright;
 
-            this.textBoxDescription.Text = "Developed by: Dr. Abolfazl Ghavidel\r\nContact me: ghavidel@torbath.ac.ir\r\nFurther information can be found at my personal website.";//AssemblyDescription;
+            this.textBoxDescription.Text = "Developed by: Dr. Abolfazl Ghavidel\r\nAssistant Professor at University of Torbat Heydarieh\r\nContact me: ghavidel@torbath.ac.ir\r\nFurther information can be found at my personal website.";//AssemblyDescription;
         }
 
         #region Assembly Attribute Accessors
